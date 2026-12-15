@@ -1,0 +1,6 @@
+{
+  "name": "tingi-repack-bulk-break-pricing",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}
